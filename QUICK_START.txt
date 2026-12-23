@@ -1,0 +1,117 @@
+╔══════════════════════════════════════════════════════════════╗
+║                  RashmiOS - Quick Start                       ║
+║            IMBS Graduation Celebration Portal 🎓              ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 STEP 1: INSTALL DEPENDENCIES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   
+   Option A - Double-click:  setup.bat
+   
+   Option B - Command Prompt:
+   > npm install
+
+   ⚠️ If using PowerShell, run this first:
+   > Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+
+
+🚀 STEP 2: START DEVELOPMENT SERVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Option A - Double-click:  dev.bat
+   
+   Option B - Command Prompt:
+   > npm run dev
+
+   Opens at: http://localhost:5173
+
+
+✏️ STEP 3: CUSTOMIZE (Optional - 2 minutes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   1. Add Photos:
+      • Copy to: public/photos/
+      • Name as: 1.jpg, 2.jpg, 3.jpg
+
+   2. Add Music:
+      • Copy to: public/music/
+      • Name as: song.mp3
+
+   3. Edit Text:
+      • Open: src/config/rashmiData.ts
+      • Update: letter, photos, gift details
+
+
+📦 STEP 4: BUILD FOR PRODUCTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   > npm run build
+
+   Output folder: dist/
+   
+   Deploy dist/ folder to:
+   • Vercel (recommended)
+   • Netlify
+   • GitHub Pages
+   • Any static hosting
+
+
+🎨 FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   ✅ Interactive parcel unboxing intro screen
+   ✅ Android-style lock screen with live clock
+   ✅ Fingerprint unlock with confetti
+   ✅ 6 interactive apps:
+      • Milestones Timeline
+      • Grad Analytics Dashboard
+      • Photo Gallery
+      • Heartfelt Letter (typewriter effect)
+      • Exam Stress Recycle Bin
+      • Digital Gift Voucher
+   ✅ Music player widget
+   ✅ Fully responsive (mobile + desktop)
+   ✅ Smooth animations with Framer Motion
+   ✅ Glassmorphism design
+   ✅ WhatsApp/social share ready
+
+
+📁 KEY FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   src/config/rashmiData.ts  ⭐ All customizable content
+   public/photos/            📸 Add photos here
+   public/music/             🎵 Add music here
+   
+   README.md                 📖 Full documentation
+   FEATURES.md              📋 Complete feature list
+   SETUP.md                 🔧 Detailed setup guide
+
+
+💡 TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   • Photos work without files (shows elegant placeholders)
+   • Music player has fallback if no file
+   • Everything customizable in ONE file (rashmiData.ts)
+   • Test on mobile and desktop for full experience
+   • Build takes ~30 seconds
+   • Zero configuration needed to start
+
+
+❓ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+   Q: PowerShell script error?
+   A: Use Command Prompt or run setup.bat
+
+   Q: Port 5173 busy?
+   A: npm run dev -- --port 3000
+
+   Q: Module errors?
+   A: Delete node_modules folder and run npm install again
+
+
+🎓 Ready to celebrate Rashmi's graduation! 🎉
+
+For more details, see README.md and FEATURES.md
